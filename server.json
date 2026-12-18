@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.screenfire/screenfire",
+  "title": "ScreenFire",
+  "description": "See what your screens show, check item stock and prices, and add a picture to a screen.",
+  "version": "1.0.0",
+  "websiteUrl": "https://screenfire.ai",
+  "repository": {
+    "url": "https://github.com/kalyanram23/screenfire-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/kalyanram23/screenfire-mcp/main/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["608x608"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://console.screenfire.ai/mcp"
+    }
+  ]
+}
